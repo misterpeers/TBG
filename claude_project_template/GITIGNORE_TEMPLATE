@@ -1,0 +1,30 @@
+# Copy into the project root renamed to .gitignore, then delete any section
+# that does not apply and add the project's own generated files.
+
+# Python bytecode caches, regenerated on every run
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build and packaging output
+build/
+dist/
+*.egg-info/
+
+# Test and coverage output
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Claude Code personal settings (shared settings in .claude/settings.json
+# stay tracked)
+.claude/settings.local.json
+
+# Operating system files
+Thumbs.db
+desktop.ini
+.DS_Store
