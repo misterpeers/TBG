@@ -1,5 +1,4 @@
-# Copy into the project root renamed to .gitignore, then delete any section
-# that does not apply and add the project's own generated files.
+# Generated files that must not be committed (see CLAUDE.md, Git practices).
 
 # Python bytecode caches, regenerated on every run
 __pycache__/
@@ -14,6 +13,9 @@ env/
 build/
 dist/
 *.egg-info/
+
+# Team sheets exported by TBG_Team.export_team_wide_format
+*.csv
 
 # Test and coverage output
 .pytest_cache/
